@@ -1,0 +1,37 @@
+Cahier d'avancement  
+
+8 au 16 Avril :  
+
+Recherche de données sur le Sénégal dans le site de HDX : car les autres données trouvées dans d’autres sites étaient trop anciennes et d’autre incompréhensible avec des types d’indices et indicateurs qui ne nous sommes pas familiers. 
+
+Opération de traitement et de filtrage des données pour une visualisation optimale 
+
+16 au 22 Avril :  
+
+Recherche de Template et design pour le site  
+
+Décision du nombre et structure des pages du site : 
+
+Présentation du projet 
+
+Présentation de la source 
+
+Définir 4 pages pour contenir les visualisations sur chaque céréale 
+
+Réalisation des visualisations : 
+
+Importer les données et réalisation des lines charts 
+
+26 Avril au 04 Mai : 
+
+Ajout de page sur le site 
+
+Représentation sur une carte du Sénégal 
+
+Détails 
+
+Elaboration d’un rapport 
+
+Description des différentes étapes de la réalisation  
+
+ 
